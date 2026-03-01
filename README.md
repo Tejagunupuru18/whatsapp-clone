@@ -134,3 +134,50 @@ This project is for educational purposes. Feel free to use it as a learning reso
 ---
 
 **Built with ❤️ for learning purposes**
+
+## 🚀 Deployment
+
+### Firebase Hosting
+
+#### Prerequisites
+- Node.js and npm installed
+- Firebase CLI installed: `npm install -g firebase-tools`
+- Firebase account
+
+#### Deployment Steps
+
+1. **Login to Firebase**
+   ```bash
+   firebase login
+   ```
+
+2. **Initialize Firebase Project**
+   ```bash
+   firebase init hosting
+   ```
+   - Select your Firebase project or create a new one
+   - Set public directory as `.` (current directory)
+   - Configure as single-page app (rewrite all URLs to `/index.html`)
+   - Do not overwrite index.html
+
+3. **Deploy to Firebase**
+   ```bash
+   firebase deploy
+   ```
+
+4. **Access Your Site**
+   - Your WhatsApp clone will be available at: `https://your-project-name.web.app`
+   - Also accessible at: `https://your-project-name.firebaseapp.com`
+
+#### Firebase Configuration Files
+- `firebase.json`: Hosting configuration with routing and caching
+- `.firebaserc`: Project configuration
+- `package.json`: Contains deployment scripts
+
+#### Continuous Deployment
+You can also set up GitHub integration with Firebase for automatic deployments when you push to your repository.
+
+### Alternative Deployment Options
+- **Vercel**: Import repository and deploy (static site)
+- **Netlify**: Drag and drop or connect GitHub repository
+- **GitHub Pages**: Enable pages in repository settings
